@@ -9,7 +9,7 @@ onMount(() => {
 	// 1. 动态加载 CWD 脚本
 	if (!window.CWDComments) {
 		const script = document.createElement("script");
-		script.src = "https://unpkg.com/cwd-widget@0.1.x/dist/cwd.js";
+		script.src = "https://unpkg.com/cwd-widget@0.2.x/dist/cwd.js";
 		script.async = true;
 		script.onload = () => {
 			initCWD();
